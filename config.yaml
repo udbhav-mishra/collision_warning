@@ -1,0 +1,8 @@
+path: C:\Users\udbhav mishra\OneDrive\Desktop\projects\collision_warning
+train: images\train
+val: images\train
+
+#Class names
+names:
+  0: cars
+  1: numberplate
